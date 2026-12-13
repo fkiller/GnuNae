@@ -1,14 +1,18 @@
 {
   "sourceUrl": "https://developers.openai.com/codex/models",
-  "defaultModel": "gpt-6.2-astra",
+  "defaultModel": "gpt-6.3-astra",
   "models": [
     {
-      "value": "gpt-6.2-astra",
-      "label": "GPT-6.2-Astra"
+      "value": "gpt-6.3-astra",
+      "label": "GPT-6.3-Astra"
     },
     {
       "value": "gpt-6.2-sol",
       "label": "GPT-6.2-Sol"
+    },
+    {
+      "value": "gpt-6.2-astra",
+      "label": "GPT-6.2-Astra"
     },
     {
       "value": "gpt-6-astra",
@@ -28,5 +32,5 @@
     }
   ],
   "deprecated": [],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-13"
 }

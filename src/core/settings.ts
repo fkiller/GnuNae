@@ -429,7 +429,7 @@ const DEFAULT_SETTINGS: AppSettings = {
         userAgent: '',
     },
     codex: {
-        model: 'gpt-6.2-astra',
+        model: 'gpt-6.3-astra',
         mode: 'agent',
         prePrompt: DEFAULT_PRE_PROMPT,
         prePromptCustomized: false,
