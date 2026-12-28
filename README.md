@@ -283,7 +283,7 @@ spawn configuration for app-managed browser automation. Current committed code
 uses the generated model list in `src/core/codex-models.json` (default `gpt-6.3-astra`, fallback `gpt-6-luna`), passes the
 selected/default model explicitly with `xhigh` reasoning in Native mode, and
 sends the selected model to Docker/Virtual Mode instead of relying on the Codex
-CLI account default. The current pinned CLI is `@openai/codex@0.179.0`. See
+CLI account default. The current pinned CLI is `@openai/codex@0.180.0`. See
 [`docs/codex-model-runtime.md`](docs/codex-model-runtime.md) for model/runtime
 failure handling and Docker parity requirements. Maintainers can run the
 OpenAI model pipeline task from GitHub Actions (`.github/workflows/codex-models.yml`)
